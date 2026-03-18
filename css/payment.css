@@ -1,0 +1,72 @@
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f2f5; }
+
+.modal-overlay {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5); /* Dim background */
+}
+
+.qr-modal {
+  background: white;
+  width: 380px;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  color: #333;
+  font-weight: bold;
+}
+
+.qr-ticket {
+  border: 1px solid #eee;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.ticket-header {
+  background-color: #e31b23; /* ABA Red */
+  color: white;
+  padding: 15px;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.ticket-info {
+  padding: 20px;
+  text-align: left;
+}
+
+.merchant-name { color: #888; font-size: 0.8rem; margin: 0; }
+
+.amount-container { margin-top: 5px; }
+
+.amount { font-size: 1.8rem; font-weight: bold; color: #333; }
+
+.currency { font-size: 0.9rem; color: #666; margin-left: 5px; }
+
+.dashed-line {
+  border-top: 2px dashed #ddd;
+  margin: 0 15px;
+}
+
+.qr-code-section { padding: 30px; }
+
+.qr-placeholder img { width: 180px; height: 180px; }
+
+.footer-text {
+  margin-top: 20px;
+  font-size: 0.8rem;
+  color: #999;
+  line-height: 1.4;
+}
+
+.close-btn { cursor: pointer; color: #00bcd4; font-size: 1.5rem; }

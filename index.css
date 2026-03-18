@@ -1,0 +1,93 @@
+
+/* style.css */
+body {
+    background-color: #fff5f8; /* Light pink background */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 10;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 800px;
+    margin-top: 100px;
+}
+
+.main-header {
+    background-color: #ef588a;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    border-radius: 25px;
+    margin-bottom: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    overflow: hidden;
+    border: 2px solid #f8bbd0;
+}
+
+.card-header {
+    background-color: #f06292;
+    color: white;
+    padding: 10px 15px;
+    font-weight: bold;
+}
+
+.input-group {
+    padding: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.input-group input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 10px;
+    padding: 30px;
+}
+
+.product-item {
+    border: 1px solid #f48fb1;
+    border-radius: 10px;
+    text-align: center;
+    padding: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.product-item:hover {
+    background-color: #fce4ec;
+}
+/* diamond size */
+.product-item img {
+    width: 80px;
+}
+
+.payment-option {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.buy-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #ec407a;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    margin-bottom: 50px;
+}

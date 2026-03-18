@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liza Topup Clone</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+<div class="container">
+    <header class="main-header">
+        <h1>LIZA TOPUP</h1>
+    </header>
+
+    <!-- Section 1: User Info -->
+    <section class="card">
+        <div class="card-header">1. Fill User Information</div>
+        <div class="input-group">
+            <input type="text" placeholder="User ID">
+            <input type="text" placeholder="Zone ID">
+        </div>
+    </section>
+
+    <!-- Section 2: Product Selection -->
+    <section class="card">
+        <div class="card-header">2. Select Product</div>
+        <div class="product-grid">
+            <!-- Example Product Item -->
+            <div class="product-item">
+                <img src="./image/diamonds.png" alt="Diamonds">
+                <p>100 Diamonds</p>
+                <span>1$</span>
+            </div>
+            <div class="product-item">
+                <img src="./image/diamonds.png" alt="Diamonds">
+                <p>200 Diamonds</p>
+                <span>1$</span>
+            </div>
+            <!-- Add more items as needed -->
+             <div class="product-item">
+                <img src="./image/diamonds.png" alt="Diamonds">
+                <p>300 Diamonds</p>
+                <span>1$</span>
+             </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Payment -->
+    <section class="card">
+        <div class="card-header">3. Payment Method</div>
+        <div class="payment-option">
+            <input type="radio" name="pay" id="aba">
+            <label for="aba">ABA PAY (Scan to pay)</label>
+        </div>
+        <div class="payment-option">
+            <input type="radio" name="pay" id="khqr">
+            <label for="khqr">KHQR (All Banks)</label>
+        </div>
+    </section>
+    <a href="./html/payment.html"><button class="buy-btn">Buy Now</button></a>
+</div>
+
+</body>
+</html>
